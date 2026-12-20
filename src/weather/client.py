@@ -1,9 +1,16 @@
+import time
+
 import requests
+
+from ..config import QWEATHER_KEY, QWEATHER_HOST, WEATHER_CACHE_TTL
 from .models import WeatherInfo
-from ..config import QWEATHER_KEY, QWEATHER_HOST
 
 
 class WeatherClient:
+    def __init__(self):
+        # 内存缓存：{(城市, 日期): (写入时刻, WeatherInfo)}，有效期 WEATHER_CACHE_TTL 秒
+        self._cache: dict[tuple[str, str], tuple[float, WeatherInfo]] = {}
+
     def _get_location_id(self, city: str) -> str:
         resp = requests.get(
             f"{QWEATHER_HOST}/geo/v2/city/lookup",
@@ -15,6 +22,13 @@ class WeatherClient:
         raise ValueError(f"未找到城市：{city}")
 
     def get_weather(self, city: str, date: str = "today") -> WeatherInfo:
+        cache_key = (city, date)
+        cached = self._cache.get(cache_key)
+        if cached is not None:
+            cached_at, cached_info = cached
+            if time.monotonic() - cached_at < WEATHER_CACHE_TTL:
+                return cached_info
+
         location_id = self._get_location_id(city)
         resp = requests.get(
             f"{QWEATHER_HOST}/v7/weather/3d",
@@ -28,7 +42,7 @@ class WeatherClient:
         idx = 0 if date == "today" else 1 if date == "tomorrow" else 0
         day = daily[idx]
 
-        return WeatherInfo(
+        info = WeatherInfo(
             city=city,
             date=day["fxDate"],
             temp_min=float(day["tempMin"]),
@@ -39,3 +53,6 @@ class WeatherClient:
             uv=day.get("uvIndex", "未知"),
             precipitation=float(day.get("precip", 0)),
         )
+
+        self._cache[cache_key] = (time.monotonic(), info)
+        return info

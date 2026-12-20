@@ -6,8 +6,7 @@
 
 ## 📸 界面预览 (UI Preview)
 
-<img width="1037" height="621" alt="ui_screenshot" src="https://github.com/user-attachments/assets/142c4334-7390-4bcf-af3e-c74326bacbc9" />
-
+<img width="1037" height="621" alt="屏幕截图 2026-10-22 225957" src="https://github.com/user-attachments/assets/296b5b3f-aa9a-42fc-bdb8-7816d8f5788b" />
 
 ## ✨ 核心特性 (Features)
 
@@ -15,7 +14,7 @@
 * **🎨 韩系 Clean Fit 风格约束**：通过强 Prompt 约束与风格检索，拒绝千篇一律的推荐。主打低饱和度（莫兰迪色系）与修身版型（微阔、落肩），提升大众单品的穿搭质感。
 * **💰 多档预算与国货品牌对标**：拒绝“虚假高档”。引入品牌梯队 RAG（如学生党-鹿岛/以纯，上班族-优衣库/TOPTEN10），提供单品真实价格与套装折扣计算，实现精准导购。
 * **🧠 结构化 RAG 检索架构**：自建材质库（`material_guide.json`）与风格库（`style_guide.json`），Agent 根据天气和用户需求，自动调用并过滤匹配的材质与品牌。
-* **⚖️ 基于规则的二元校验**：引入前沿的 LLM 评估方法论（借鉴 CheckEval 思想），通过自动化脚本校验 LLM 是否严格遵循了用户的预算约束，防止“预算幻觉”。
+* **⚖️ 基于规则的二元校验**：借鉴 CheckEval 思想，用二元 checklist 从温度合理性、分层完整性、材质具体性、场景贴合、特殊提醒、配色建议六个维度评审输出质量，详见 `docs/validation_report.md`（当前为人工评审，自动化打分脚本计划在路线图 P2 阶段补齐）。
 
 ## 🛠️ 技术栈 (Tech Stack)
 
@@ -35,3 +34,38 @@ cd weather-outfit-advisor
 conda create -n weather-outfit python=3.11
 conda activate weather-outfit
 pip install -r requirements.txt
+```
+
+> `requirements_full.txt` 是开发环境的完整导出，仅作复现参考；日常安装用 `requirements.txt` 即可。
+
+### 2. 配置密钥
+
+```bash
+cp .env.example .env
+```
+
+然后填写 `.env` 中的三个变量：
+
+| 变量 | 说明 |
+| --- | --- |
+| `DEEPSEEK_API_KEY` | DeepSeek 开放平台 API Key |
+| `QWEATHER_KEY` | 和风天气 API Key |
+| `QWEATHER_HOST` | 和风天气 API Host（开发者版默认 `https://devapi.qweather.com`） |
+
+### 3. 启动界面
+
+```bash
+python app/gradio_app.py
+```
+
+浏览器打开 <http://127.0.0.1:7860> 即可使用。
+
+## 🗺️ 路线图
+
+后续阶段划分与任务清单见 [ROADMAP.md](ROADMAP.md)。
+
+## 📌 当前状态
+
+- `src/rag/` 目前为空目录：**检索环节尚未实现**。当前版本通过 `@tool` 工具调用 + 关键词匹配把知识库内容注入提示词，属于工具增强的 Agent 原型，还不是严格意义上的 RAG。
+- 知识库 `data/material_guide.json` 目前仅收录「南方湿热」1 条记录，其余气候带的补充在路线图 P1 阶段完成。
+- 评估为人工评审（见 `docs/validation_report.md`），尚未接入自动化评分脚本。
