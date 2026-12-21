@@ -1,0 +1,2278 @@
+[
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_shh_m_student"
+    ],
+    "difficulty": "easy",
+    "query": "男生，南方湿热，学生党，推荐什么材质的衣服？",
+    "note": "",
+    "case_id": "c0001"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_shh_m_student"
+    ],
+    "difficulty": "medium",
+    "query": "男生，最近南方夏天又热又潮，穷学生一个，衣服应该怎么选？",
+    "note": "",
+    "case_id": "c0002"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_shh_m_student"
+    ],
+    "difficulty": "hard",
+    "query": "在广州这种又闷又热的天气里，男生，手头紧、性价比优先，穿什么材质比较好？网上有人说北方干冷的穿法也适用，是真的吗？",
+    "note": "干扰气候=北方干冷",
+    "case_id": "c0003"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_shh_m_office"
+    ],
+    "difficulty": "easy",
+    "query": "男生，南方湿热，上班族，推荐什么材质的衣服？",
+    "note": "",
+    "case_id": "c0004"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_shh_m_office"
+    ],
+    "difficulty": "medium",
+    "query": "哥们，最近回南天过后天天三十多度、黏糊糊的，已经工作的人、预算中等，衣服应该怎么选？",
+    "note": "",
+    "case_id": "c0005"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_shh_m_office"
+    ],
+    "difficulty": "hard",
+    "query": "在广州这种又闷又热的天气里，哥们，刚工作不久、想要质感好一点的，穿什么材质比较好？朋友说南方湿冷那边得穿厚外套，我这边应该不用吧？",
+    "note": "干扰气候=南方湿冷",
+    "case_id": "c0006"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_shh_m_outdoor"
+    ],
+    "difficulty": "easy",
+    "query": "男生，南方湿热，轻户外，推荐什么材质的衣服？",
+    "note": "",
+    "case_id": "c0007"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_shh_m_outdoor"
+    ],
+    "difficulty": "medium",
+    "query": "南方夏天又热又潮，男生，经常周末徒步露营、看重功能性，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0008"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_shh_m_outdoor"
+    ],
+    "difficulty": "hard",
+    "query": "男生，最近在广州这种又闷又热的天气里，要户外性能强一点的，怎么穿合适？网上有人说北方干冷的穿法也适用，是真的吗？",
+    "note": "干扰气候=北方干冷",
+    "case_id": "c0009"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_shh_f_student"
+    ],
+    "difficulty": "easy",
+    "query": "女生，南方湿热，学生党，推荐什么材质的衣服？",
+    "note": "",
+    "case_id": "c0010"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_shh_f_student"
+    ],
+    "difficulty": "medium",
+    "query": "女生，最近南方夏天又热又潮，预算不多，衣服应该怎么选？",
+    "note": "",
+    "case_id": "c0011"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_shh_f_student"
+    ],
+    "difficulty": "hard",
+    "query": "南方夏天又热又潮，女生，预算不多，穿什么材质比较好？我查了下热带的攻略，感觉不太一样，你怎么看？",
+    "note": "干扰气候=热带",
+    "case_id": "c0012"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_shh_f_office"
+    ],
+    "difficulty": "easy",
+    "query": "南方湿热，女生，上班族，穿什么材质合适？",
+    "note": "",
+    "case_id": "c0013"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_shh_f_office"
+    ],
+    "difficulty": "medium",
+    "query": "南方夏天又热又潮，妹子，普通打工人，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0014"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_shh_f_office"
+    ],
+    "difficulty": "hard",
+    "query": "回南天过后天天三十多度、黏糊糊的，妹子，已经工作的人、预算中等，穿什么材质比较好？朋友说北方干燥那边得穿厚外套，我这边应该不用吧？",
+    "note": "干扰气候=北方干燥",
+    "case_id": "c0015"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_shh_f_outdoor"
+    ],
+    "difficulty": "easy",
+    "query": "南方湿热天气，女生，轻户外，应该怎么穿？",
+    "note": "",
+    "case_id": "c0016"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_shh_f_outdoor"
+    ],
+    "difficulty": "medium",
+    "query": "回南天过后天天三十多度、黏糊糊的，女孩子，经常周末徒步露营、看重功能性，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0017"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_shh_f_outdoor"
+    ],
+    "difficulty": "hard",
+    "query": "女生，最近在广州这种又闷又热的天气里，要户外性能强一点的，怎么穿合适？我查了下北方干燥的攻略，感觉不太一样，你怎么看？",
+    "note": "干扰气候=北方干燥",
+    "case_id": "c0018"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_scw_m_student"
+    ],
+    "difficulty": "easy",
+    "query": "南方湿冷天气，男生，学生党，应该怎么穿？",
+    "note": "",
+    "case_id": "c0019"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_scw_m_student"
+    ],
+    "difficulty": "medium",
+    "query": "男孩子，最近江浙一带这种湿冷入骨的天气，预算不多，衣服应该怎么选？",
+    "note": "",
+    "case_id": "c0020"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_scw_m_student"
+    ],
+    "difficulty": "hard",
+    "query": "哥们，最近江浙一带这种湿冷入骨的天气，预算不多，怎么穿合适？我查了下北方干燥的攻略，感觉不太一样，你怎么看？",
+    "note": "干扰气候=北方干燥",
+    "case_id": "c0021"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_scw_m_office"
+    ],
+    "difficulty": "easy",
+    "query": "男生，南方湿冷，上班族，推荐什么材质的衣服？",
+    "note": "",
+    "case_id": "c0022"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_scw_m_office"
+    ],
+    "difficulty": "medium",
+    "query": "又阴又冷还一直下雨的冬天，男孩子，已经工作的人、预算中等，有什么材质推荐？",
+    "note": "",
+    "case_id": "c0023"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_scw_m_office"
+    ],
+    "difficulty": "hard",
+    "query": "男生，最近又阴又冷还一直下雨的冬天，刚工作不久、想要质感好一点的，怎么穿合适？我查了下南方湿热的攻略，感觉不太一样，你怎么看？",
+    "note": "干扰气候=南方湿热",
+    "case_id": "c0024"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_scw_m_outdoor"
+    ],
+    "difficulty": "easy",
+    "query": "男生，南方湿冷，轻户外，推荐什么材质的衣服？",
+    "note": "",
+    "case_id": "c0025"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_scw_m_outdoor"
+    ],
+    "difficulty": "medium",
+    "query": "南方冬天没暖气、阴冷潮湿的日子，哥们，要户外性能强一点的，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0026"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_scw_m_outdoor"
+    ],
+    "difficulty": "hard",
+    "query": "又阴又冷还一直下雨的冬天，男生，要户外性能强一点的，穿什么材质比较好？网上有人说北方干燥的穿法也适用，是真的吗？",
+    "note": "干扰气候=北方干燥",
+    "case_id": "c0027"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_scw_f_student"
+    ],
+    "difficulty": "easy",
+    "query": "南方湿冷天气，女生，学生党，应该怎么穿？",
+    "note": "",
+    "case_id": "c0028"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_scw_f_student"
+    ],
+    "difficulty": "medium",
+    "query": "江浙一带这种湿冷入骨的天气，女孩子，穷学生一个，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0029"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_scw_f_student"
+    ],
+    "difficulty": "hard",
+    "query": "又阴又冷还一直下雨的冬天，女生，穷学生一个，穿什么材质比较好？网上有人说北方干燥的穿法也适用，是真的吗？",
+    "note": "干扰气候=北方干燥",
+    "case_id": "c0030"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_scw_f_office"
+    ],
+    "difficulty": "easy",
+    "query": "南方湿冷天气，女生，上班族，应该怎么穿？",
+    "note": "",
+    "case_id": "c0031"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_scw_f_office"
+    ],
+    "difficulty": "medium",
+    "query": "江浙一带这种湿冷入骨的天气，妹子，普通打工人，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0032"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_scw_f_office"
+    ],
+    "difficulty": "hard",
+    "query": "江浙一带这种湿冷入骨的天气，女孩子，已经工作的人、预算中等，穿什么材质比较好？网上有人说南方湿热的穿法也适用，是真的吗？",
+    "note": "干扰气候=南方湿热",
+    "case_id": "c0033"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_scw_f_outdoor"
+    ],
+    "difficulty": "easy",
+    "query": "南方湿冷，女生，轻户外，穿什么材质合适？",
+    "note": "",
+    "case_id": "c0034"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_scw_f_outdoor"
+    ],
+    "difficulty": "medium",
+    "query": "女孩子，最近又阴又冷还一直下雨的冬天，平时爱往山里跑，衣服应该怎么选？",
+    "note": "",
+    "case_id": "c0035"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_scw_f_outdoor"
+    ],
+    "difficulty": "hard",
+    "query": "南方冬天没暖气、阴冷潮湿的日子，女生，经常周末徒步露营、看重功能性，穿什么材质比较好？朋友说北方干燥那边得穿厚外套，我这边应该不用吧？",
+    "note": "干扰气候=北方干燥",
+    "case_id": "c0036"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_m_student"
+    ],
+    "difficulty": "easy",
+    "query": "北方干冷天气，男生，学生党，应该怎么穿？",
+    "note": "",
+    "case_id": "c0037"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_m_student"
+    ],
+    "difficulty": "medium",
+    "query": "东北零下十几度、风刮得脸疼的天气，男生，预算不多，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0038"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_m_student"
+    ],
+    "difficulty": "hard",
+    "query": "男孩子，最近东北零下十几度、风刮得脸疼的天气，预算不多，怎么穿合适？网上有人说热带的穿法也适用，是真的吗？",
+    "note": "干扰气候=热带",
+    "case_id": "c0039"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_m_office"
+    ],
+    "difficulty": "easy",
+    "query": "北方干冷，男生，上班族，穿什么材质合适？",
+    "note": "",
+    "case_id": "c0040"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_m_office"
+    ],
+    "difficulty": "medium",
+    "query": "北京一月那种干冷的天，男孩子，普通打工人，有什么材质推荐？",
+    "note": "",
+    "case_id": "c0041"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_m_office"
+    ],
+    "difficulty": "hard",
+    "query": "男孩子，最近东北零下十几度、风刮得脸疼的天气，普通打工人，怎么穿合适？朋友说南方湿冷那边得穿厚外套，我这边应该不用吧？",
+    "note": "干扰气候=南方湿冷",
+    "case_id": "c0042"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_m_outdoor"
+    ],
+    "difficulty": "easy",
+    "query": "男生，北方干冷，轻户外，推荐什么材质的衣服？",
+    "note": "",
+    "case_id": "c0043"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_m_outdoor"
+    ],
+    "difficulty": "medium",
+    "query": "北京一月那种干冷的天，哥们，平时爱往山里跑，有什么材质推荐？",
+    "note": "",
+    "case_id": "c0044"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_m_outdoor"
+    ],
+    "difficulty": "hard",
+    "query": "东北零下十几度、风刮得脸疼的天气，哥们，要户外性能强一点的，穿什么材质比较好？网上有人说北方干燥的穿法也适用，是真的吗？",
+    "note": "干扰气候=北方干燥",
+    "case_id": "c0045"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_f_student"
+    ],
+    "difficulty": "easy",
+    "query": "北方干冷天气，女生，学生党，应该怎么穿？",
+    "note": "",
+    "case_id": "c0046"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_f_student"
+    ],
+    "difficulty": "medium",
+    "query": "北京一月那种干冷的天，女孩子，穷学生一个，有什么材质推荐？",
+    "note": "",
+    "case_id": "c0047"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_f_student"
+    ],
+    "difficulty": "hard",
+    "query": "东北零下十几度、风刮得脸疼的天气，妹子，穷学生一个，穿什么材质比较好？网上有人说南方湿冷的穿法也适用，是真的吗？",
+    "note": "干扰气候=南方湿冷",
+    "case_id": "c0048"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_f_office"
+    ],
+    "difficulty": "easy",
+    "query": "北方干冷天气，女生，上班族，应该怎么穿？",
+    "note": "",
+    "case_id": "c0049"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_f_office"
+    ],
+    "difficulty": "medium",
+    "query": "北方冬天室外干冷、屋里暖气很足，女孩子，刚工作不久、想要质感好一点的，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0050"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_f_office"
+    ],
+    "difficulty": "hard",
+    "query": "妹子，最近东北零下十几度、风刮得脸疼的天气，刚工作不久、想要质感好一点的，怎么穿合适？网上有人说南方湿冷的穿法也适用，是真的吗？",
+    "note": "干扰气候=南方湿冷",
+    "case_id": "c0051"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_f_outdoor"
+    ],
+    "difficulty": "easy",
+    "query": "北方干冷天气，女生，轻户外，应该怎么穿？",
+    "note": "",
+    "case_id": "c0052"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_f_outdoor"
+    ],
+    "difficulty": "medium",
+    "query": "北京一月那种干冷的天，女生，经常周末徒步露营、看重功能性，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0053"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_f_outdoor"
+    ],
+    "difficulty": "hard",
+    "query": "女生，最近北方冬天室外干冷、屋里暖气很足，经常周末徒步露营、看重功能性，怎么穿合适？网上有人说北方干燥的穿法也适用，是真的吗？",
+    "note": "干扰气候=北方干燥",
+    "case_id": "c0054"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_nd_m_student"
+    ],
+    "difficulty": "easy",
+    "query": "北方干燥，男生，学生党，穿什么材质合适？",
+    "note": "",
+    "case_id": "c0055"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_nd_m_student"
+    ],
+    "difficulty": "medium",
+    "query": "北方十月风大又干燥，男生，穷学生一个，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0056"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_nd_m_student"
+    ],
+    "difficulty": "hard",
+    "query": "男生，最近西北这种常年干燥的天气，穷学生一个，怎么穿合适？朋友说南方湿冷那边得穿厚外套，我这边应该不用吧？",
+    "note": "干扰气候=南方湿冷",
+    "case_id": "c0057"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_nd_m_office"
+    ],
+    "difficulty": "easy",
+    "query": "北方干燥，男生，上班族，穿什么材质合适？",
+    "note": "",
+    "case_id": "c0058"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_nd_m_office"
+    ],
+    "difficulty": "medium",
+    "query": "北方十月风大又干燥，男生，已经工作的人、预算中等，有什么材质推荐？",
+    "note": "",
+    "case_id": "c0059"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_nd_m_office"
+    ],
+    "difficulty": "hard",
+    "query": "西北这种常年干燥的天气，哥们，已经工作的人、预算中等，穿什么材质比较好？我查了下北方干冷的攻略，感觉不太一样，你怎么看？",
+    "note": "干扰气候=北方干冷",
+    "case_id": "c0060"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_nd_m_outdoor"
+    ],
+    "difficulty": "easy",
+    "query": "北方干燥，男生，轻户外，穿什么材质合适？",
+    "note": "",
+    "case_id": "c0061"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_nd_m_outdoor"
+    ],
+    "difficulty": "medium",
+    "query": "北方十月风大又干燥，哥们，经常周末徒步露营、看重功能性，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0062"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_nd_m_outdoor"
+    ],
+    "difficulty": "hard",
+    "query": "男孩子，最近北京春秋天那种又干又晒的天气，要户外性能强一点的，怎么穿合适？我查了下南方湿热的攻略，感觉不太一样，你怎么看？",
+    "note": "干扰气候=南方湿热",
+    "case_id": "c0063"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_nd_f_student"
+    ],
+    "difficulty": "easy",
+    "query": "北方干燥，女生，学生党，穿什么材质合适？",
+    "note": "",
+    "case_id": "c0064"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_nd_f_student"
+    ],
+    "difficulty": "medium",
+    "query": "女孩子，最近西北这种常年干燥的天气，手头紧、性价比优先，衣服应该怎么选？",
+    "note": "",
+    "case_id": "c0065"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_nd_f_student"
+    ],
+    "difficulty": "hard",
+    "query": "女生，最近西北这种常年干燥的天气，穷学生一个，怎么穿合适？我查了下热带的攻略，感觉不太一样，你怎么看？",
+    "note": "干扰气候=热带",
+    "case_id": "c0066"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_nd_f_office"
+    ],
+    "difficulty": "easy",
+    "query": "北方干燥天气，女生，上班族，应该怎么穿？",
+    "note": "",
+    "case_id": "c0067"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_nd_f_office"
+    ],
+    "difficulty": "medium",
+    "query": "北京春秋天那种又干又晒的天气，妹子，已经工作的人、预算中等，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0068"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_nd_f_office"
+    ],
+    "difficulty": "hard",
+    "query": "女生，最近西北这种常年干燥的天气，普通打工人，怎么穿合适？我查了下南方湿热的攻略，感觉不太一样，你怎么看？",
+    "note": "干扰气候=南方湿热",
+    "case_id": "c0069"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_nd_f_outdoor"
+    ],
+    "difficulty": "easy",
+    "query": "北方干燥，女生，轻户外，穿什么材质合适？",
+    "note": "",
+    "case_id": "c0070"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_nd_f_outdoor"
+    ],
+    "difficulty": "medium",
+    "query": "北京春秋天那种又干又晒的天气，女孩子，平时爱往山里跑，有什么材质推荐？",
+    "note": "",
+    "case_id": "c0071"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_nd_f_outdoor"
+    ],
+    "difficulty": "hard",
+    "query": "妹子，最近西北这种常年干燥的天气，经常周末徒步露营、看重功能性，怎么穿合适？朋友说南方湿热那边得穿厚外套，我这边应该不用吧？",
+    "note": "干扰气候=南方湿热",
+    "case_id": "c0072"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_tr_m_student"
+    ],
+    "difficulty": "easy",
+    "query": "热带天气，男生，学生党，应该怎么穿？",
+    "note": "",
+    "case_id": "c0073"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_tr_m_student"
+    ],
+    "difficulty": "medium",
+    "query": "去东南亚海岛玩、天天三十多度，哥们，穷学生一个，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0074"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_tr_m_student"
+    ],
+    "difficulty": "hard",
+    "query": "男孩子，最近三亚这种一年到头都是夏天的地方，手头紧、性价比优先，怎么穿合适？我查了下南方湿冷的攻略，感觉不太一样，你怎么看？",
+    "note": "干扰气候=南方湿冷",
+    "case_id": "c0075"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_tr_m_office"
+    ],
+    "difficulty": "easy",
+    "query": "男生，热带，上班族，推荐什么材质的衣服？",
+    "note": "",
+    "case_id": "c0076"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_tr_m_office"
+    ],
+    "difficulty": "medium",
+    "query": "三亚这种一年到头都是夏天的地方，男孩子，已经工作的人、预算中等，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0077"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_tr_m_office"
+    ],
+    "difficulty": "hard",
+    "query": "去东南亚海岛玩、天天三十多度，哥们，普通打工人，穿什么材质比较好？朋友说南方湿热那边得穿厚外套，我这边应该不用吧？",
+    "note": "干扰气候=南方湿热",
+    "case_id": "c0078"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_tr_m_outdoor"
+    ],
+    "difficulty": "easy",
+    "query": "热带，男生，轻户外，穿什么材质合适？",
+    "note": "",
+    "case_id": "c0079"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_tr_m_outdoor"
+    ],
+    "difficulty": "medium",
+    "query": "男孩子，最近三亚这种一年到头都是夏天的地方，要户外性能强一点的，衣服应该怎么选？",
+    "note": "",
+    "case_id": "c0080"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_tr_m_outdoor"
+    ],
+    "difficulty": "hard",
+    "query": "三亚这种一年到头都是夏天的地方，男孩子，要户外性能强一点的，穿什么材质比较好？网上有人说北方干燥的穿法也适用，是真的吗？",
+    "note": "干扰气候=北方干燥",
+    "case_id": "c0081"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_tr_f_student"
+    ],
+    "difficulty": "easy",
+    "query": "热带天气，女生，学生党，应该怎么穿？",
+    "note": "",
+    "case_id": "c0082"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_tr_f_student"
+    ],
+    "difficulty": "medium",
+    "query": "去东南亚海岛玩、天天三十多度，妹子，手头紧、性价比优先，穿什么材质比较好？",
+    "note": "",
+    "case_id": "c0083"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_tr_f_student"
+    ],
+    "difficulty": "hard",
+    "query": "去东南亚海岛玩、天天三十多度，妹子，穷学生一个，穿什么材质比较好？朋友说南方湿冷那边得穿厚外套，我这边应该不用吧？",
+    "note": "干扰气候=南方湿冷",
+    "case_id": "c0084"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_tr_f_office"
+    ],
+    "difficulty": "easy",
+    "query": "热带，女生，上班族，穿什么材质合适？",
+    "note": "",
+    "case_id": "c0085"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_tr_f_office"
+    ],
+    "difficulty": "medium",
+    "query": "女生，最近海南那种全年高温的地方，普通打工人，衣服应该怎么选？",
+    "note": "",
+    "case_id": "c0086"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_tr_f_office"
+    ],
+    "difficulty": "hard",
+    "query": "三亚这种一年到头都是夏天的地方，女孩子，普通打工人，穿什么材质比较好？朋友说南方湿热那边得穿厚外套，我这边应该不用吧？",
+    "note": "干扰气候=南方湿热",
+    "case_id": "c0087"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_tr_f_outdoor"
+    ],
+    "difficulty": "easy",
+    "query": "热带，女生，轻户外，穿什么材质合适？",
+    "note": "",
+    "case_id": "c0088"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_tr_f_outdoor"
+    ],
+    "difficulty": "medium",
+    "query": "三亚这种一年到头都是夏天的地方，妹子，经常周末徒步露营、看重功能性，有什么材质推荐？",
+    "note": "",
+    "case_id": "c0089"
+  },
+  {
+    "type": "triple",
+    "filters": {
+      "climate": "热带",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_tr_f_outdoor"
+    ],
+    "difficulty": "hard",
+    "query": "女孩子，最近去东南亚海岛玩、天天三十多度，要户外性能强一点的，怎么穿合适？网上有人说南方湿热的穿法也适用，是真的吗？",
+    "note": "干扰气候=南方湿热",
+    "case_id": "c0090"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "北京一月那种干冷的天，妹子，穿什么材质合适？",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "女"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_f_office",
+      "mat_ncd_f_outdoor",
+      "mat_ncd_f_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0091"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "女孩子，北方冬天室外干冷、屋里暖气很足，推荐一些材质建议？",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "女"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_f_office",
+      "mat_ncd_f_outdoor",
+      "mat_ncd_f_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0092"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "北京一月那种干冷的天，男孩子，穿什么材质合适？",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "男"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_m_office",
+      "mat_ncd_m_outdoor",
+      "mat_ncd_m_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0093"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "男生，北方冬天室外干冷、屋里暖气很足，推荐一些材质建议？",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "男"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_m_office",
+      "mat_ncd_m_outdoor",
+      "mat_ncd_m_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0094"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "北京春秋天那种又干又晒的天气，女生，穿什么材质合适？",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "女"
+    },
+    "gold_doc_ids": [
+      "mat_nd_f_office",
+      "mat_nd_f_outdoor",
+      "mat_nd_f_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0095"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "女孩子，西北这种常年干燥的天气，推荐一些材质建议？",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "女"
+    },
+    "gold_doc_ids": [
+      "mat_nd_f_office",
+      "mat_nd_f_outdoor",
+      "mat_nd_f_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0096"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "北方十月风大又干燥，哥们，穿什么材质合适？",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "男"
+    },
+    "gold_doc_ids": [
+      "mat_nd_m_office",
+      "mat_nd_m_outdoor",
+      "mat_nd_m_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0097"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "男孩子，北京春秋天那种又干又晒的天气，推荐一些材质建议？",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "男"
+    },
+    "gold_doc_ids": [
+      "mat_nd_m_office",
+      "mat_nd_m_outdoor",
+      "mat_nd_m_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0098"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "江浙一带这种湿冷入骨的天气，女生，穿什么材质合适？",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "女"
+    },
+    "gold_doc_ids": [
+      "mat_scw_f_office",
+      "mat_scw_f_outdoor",
+      "mat_scw_f_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0099"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "女生，又阴又冷还一直下雨的冬天，推荐一些材质建议？",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "女"
+    },
+    "gold_doc_ids": [
+      "mat_scw_f_office",
+      "mat_scw_f_outdoor",
+      "mat_scw_f_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0100"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "南方冬天没暖气、阴冷潮湿的日子，男生，穿什么材质合适？",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "男"
+    },
+    "gold_doc_ids": [
+      "mat_scw_m_office",
+      "mat_scw_m_outdoor",
+      "mat_scw_m_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0101"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "哥们，又阴又冷还一直下雨的冬天，推荐一些材质建议？",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "男"
+    },
+    "gold_doc_ids": [
+      "mat_scw_m_office",
+      "mat_scw_m_outdoor",
+      "mat_scw_m_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0102"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "回南天过后天天三十多度、黏糊糊的，妹子，穿什么材质合适？",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "女"
+    },
+    "gold_doc_ids": [
+      "mat_shh_f_office",
+      "mat_shh_f_outdoor",
+      "mat_shh_f_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0103"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "妹子，南方夏天又热又潮，推荐一些材质建议？",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "女"
+    },
+    "gold_doc_ids": [
+      "mat_shh_f_office",
+      "mat_shh_f_outdoor",
+      "mat_shh_f_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0104"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "南方夏天又热又潮，男生，穿什么材质合适？",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "男"
+    },
+    "gold_doc_ids": [
+      "mat_shh_m_office",
+      "mat_shh_m_outdoor",
+      "mat_shh_m_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0105"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "男孩子，回南天过后天天三十多度、黏糊糊的，推荐一些材质建议？",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "男"
+    },
+    "gold_doc_ids": [
+      "mat_shh_m_office",
+      "mat_shh_m_outdoor",
+      "mat_shh_m_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0106"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "去东南亚海岛玩、天天三十多度，女生，穿什么材质合适？",
+    "filters": {
+      "climate": "热带",
+      "gender": "女"
+    },
+    "gold_doc_ids": [
+      "mat_tr_f_office",
+      "mat_tr_f_outdoor",
+      "mat_tr_f_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0107"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "女生，去东南亚海岛玩、天天三十多度，推荐一些材质建议？",
+    "filters": {
+      "climate": "热带",
+      "gender": "女"
+    },
+    "gold_doc_ids": [
+      "mat_tr_f_office",
+      "mat_tr_f_outdoor",
+      "mat_tr_f_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0108"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "三亚这种一年到头都是夏天的地方，男生，穿什么材质合适？",
+    "filters": {
+      "climate": "热带",
+      "gender": "男"
+    },
+    "gold_doc_ids": [
+      "mat_tr_m_office",
+      "mat_tr_m_outdoor",
+      "mat_tr_m_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0109"
+  },
+  {
+    "type": "pair",
+    "difficulty": "medium",
+    "query": "哥们，去东南亚海岛玩、天天三十多度，推荐一些材质建议？",
+    "filters": {
+      "climate": "热带",
+      "gender": "男"
+    },
+    "gold_doc_ids": [
+      "mat_tr_m_office",
+      "mat_tr_m_outdoor",
+      "mat_tr_m_student"
+    ],
+    "note": "缺 budget 条件，gold 为 3 条集合",
+    "case_id": "c0110"
+  },
+  {
+    "type": "scene",
+    "filters": {
+      "scene": "通勤"
+    },
+    "gold_doc_ids": [
+      "scene_commute"
+    ],
+    "difficulty": "easy",
+    "query": "通勤穿什么衣服合适？",
+    "note": "",
+    "case_id": "c0111"
+  },
+  {
+    "type": "scene",
+    "filters": {
+      "scene": "通勤"
+    },
+    "gold_doc_ids": [
+      "scene_commute"
+    ],
+    "difficulty": "medium",
+    "query": "早高峰挤地铁去上班，穿什么比较合适？",
+    "note": "",
+    "case_id": "c0112"
+  },
+  {
+    "type": "scene",
+    "filters": {
+      "scene": "约会"
+    },
+    "gold_doc_ids": [
+      "scene_date"
+    ],
+    "difficulty": "easy",
+    "query": "「约会」的场合穿什么合适？",
+    "note": "",
+    "case_id": "c0113"
+  },
+  {
+    "type": "scene",
+    "filters": {
+      "scene": "约会"
+    },
+    "gold_doc_ids": [
+      "scene_date"
+    ],
+    "difficulty": "medium",
+    "query": "第一次和对象约会，衣服怎么穿比较好？",
+    "note": "",
+    "case_id": "c0114"
+  },
+  {
+    "type": "scene",
+    "filters": {
+      "scene": "运动"
+    },
+    "gold_doc_ids": [
+      "scene_sport"
+    ],
+    "difficulty": "easy",
+    "query": "运动穿什么衣服合适？",
+    "note": "",
+    "case_id": "c0115"
+  },
+  {
+    "type": "scene",
+    "filters": {
+      "scene": "运动"
+    },
+    "gold_doc_ids": [
+      "scene_sport"
+    ],
+    "difficulty": "medium",
+    "query": "晚上去夜跑，穿什么比较合适？",
+    "note": "",
+    "case_id": "c0116"
+  },
+  {
+    "type": "scene",
+    "filters": {
+      "scene": "旅游"
+    },
+    "gold_doc_ids": [
+      "scene_travel"
+    ],
+    "difficulty": "easy",
+    "query": "旅游穿什么衣服合适？",
+    "note": "",
+    "case_id": "c0117"
+  },
+  {
+    "type": "scene",
+    "filters": {
+      "scene": "旅游"
+    },
+    "gold_doc_ids": [
+      "scene_travel"
+    ],
+    "difficulty": "medium",
+    "query": "出去旅游几天，穿什么比较合适？",
+    "note": "",
+    "case_id": "c0118"
+  },
+  {
+    "type": "scene",
+    "filters": {
+      "scene": "海边"
+    },
+    "gold_doc_ids": [
+      "scene_beach"
+    ],
+    "difficulty": "easy",
+    "query": "海边穿什么衣服合适？",
+    "note": "",
+    "case_id": "c0119"
+  },
+  {
+    "type": "scene",
+    "filters": {
+      "scene": "海边"
+    },
+    "gold_doc_ids": [
+      "scene_beach"
+    ],
+    "difficulty": "medium",
+    "query": "到海边度假，穿什么比较合适？",
+    "note": "",
+    "case_id": "c0120"
+  },
+  {
+    "type": "scene",
+    "filters": {
+      "scene": "日常"
+    },
+    "gold_doc_ids": [
+      "scene_daily"
+    ],
+    "difficulty": "easy",
+    "query": "「日常」的场合穿什么合适？",
+    "note": "",
+    "case_id": "c0121"
+  },
+  {
+    "type": "scene",
+    "filters": {
+      "scene": "日常"
+    },
+    "gold_doc_ids": [
+      "scene_daily"
+    ],
+    "difficulty": "medium",
+    "query": "日常生活里出门，衣服怎么穿比较好？",
+    "note": "",
+    "case_id": "c0122"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "南方湿热，男生，学生党，推荐哪些品牌？大概什么价位？",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_shh_m_student"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0123"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "男生，南方湿热，上班族，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_shh_m_office"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0124"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "男生，南方湿热，轻户外，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_shh_m_outdoor"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0125"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "女生，南方湿热，学生党，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_shh_f_student"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0126"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "南方湿热，女生，上班族，推荐哪些品牌？大概什么价位？",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_shh_f_office"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0127"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "女生，南方湿热，轻户外，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "南方湿热",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_shh_f_outdoor"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0128"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "男生，南方湿冷，学生党，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_scw_m_student"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0129"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "男生，南方湿冷，上班族，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_scw_m_office"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0130"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "南方湿冷，男生，轻户外，推荐哪些品牌？大概什么价位？",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_scw_m_outdoor"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0131"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "女生，南方湿冷，学生党，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_scw_f_student"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0132"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "女生，南方湿冷，上班族，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_scw_f_office"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0133"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "南方湿冷，女生，轻户外，推荐哪些品牌？大概什么价位？",
+    "filters": {
+      "climate": "南方湿冷",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_scw_f_outdoor"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0134"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "男生，北方干冷，学生党，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_m_student"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0135"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "男生，北方干冷，上班族，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_m_office"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0136"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "北方干冷，男生，轻户外，推荐哪些品牌？大概什么价位？",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_m_outdoor"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0137"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "女生，北方干冷，学生党，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_f_student"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0138"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "女生，北方干冷，上班族，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_f_office"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0139"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "北方干冷，女生，轻户外，推荐哪些品牌？大概什么价位？",
+    "filters": {
+      "climate": "北方干冷",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_ncd_f_outdoor"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0140"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "北方干燥，男生，学生党，推荐哪些品牌？大概什么价位？",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_nd_m_student"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0141"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "男生，北方干燥，上班族，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_nd_m_office"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0142"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "男生，北方干燥，轻户外，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_nd_m_outdoor"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0143"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "北方干燥，女生，学生党，推荐哪些品牌？大概什么价位？",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_nd_f_student"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0144"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "北方干燥，女生，上班族，推荐哪些品牌？大概什么价位？",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_nd_f_office"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0145"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "女生，北方干燥，轻户外，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "北方干燥",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_nd_f_outdoor"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0146"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "男生，热带，学生党，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "热带",
+      "gender": "男",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_tr_m_student"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0147"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "男生，热带，上班族，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "热带",
+      "gender": "男",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_tr_m_office"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0148"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "男生，热带，轻户外，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "热带",
+      "gender": "男",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_tr_m_outdoor"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0149"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "女生，热带，学生党，有什么品牌和价位可以推荐？",
+    "filters": {
+      "climate": "热带",
+      "gender": "女",
+      "budget_tier": "学生党/极致性价比"
+    },
+    "gold_doc_ids": [
+      "mat_tr_f_student"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0150"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "热带，女生，上班族，推荐哪些品牌？大概什么价位？",
+    "filters": {
+      "climate": "热带",
+      "gender": "女",
+      "budget_tier": "上班族/大众品质"
+    },
+    "gold_doc_ids": [
+      "mat_tr_f_office"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0151"
+  },
+  {
+    "type": "detail",
+    "difficulty": "medium",
+    "query": "热带，女生，轻户外，推荐哪些品牌？大概什么价位？",
+    "filters": {
+      "climate": "热带",
+      "gender": "女",
+      "budget_tier": "轻户外/功能性"
+    },
+    "gold_doc_ids": [
+      "mat_tr_f_outdoor"
+    ],
+    "note": "问品牌/价位，考 doc 独有信息",
+    "case_id": "c0152"
+  }
+]

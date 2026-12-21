@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-21T21:32:02",
+  "docs": 36,
+  "dense_available": true,
+  "dense_error": null,
+  "modes": {
+    "bm25": [
+      "scene_commute",
+      "mat_shh_f_student"
+    ],
+    "dense": [
+      "mat_shh_f_student",
+      "scene_commute",
+      "scene_beach"
+    ],
+    "hybrid": [
+      "scene_commute",
+      "mat_shh_f_student",
+      "scene_beach"
+    ]
+  },
+  "avg_ms": 29.6
+}

@@ -17,7 +17,7 @@
 | Agent | `src/agent/outfit_agent.py` | `create_agent` + 3 个 `@tool`，ReAct 循环跑通 |
 | 知识库 | `data/material_guide.json`、`style_guide.json` | 材质库 1 条；风格库 1 份约束文本 |
 | 前端 | `app/gradio_app.py` | Gradio 5 参数，Markdown 输出 |
-| 人工评测 | `notebooks/02_validation_test.ipynb`、`data/validation_outputs.json`、`docs/validation_report.md` | 5 条用例，原始输出已存档 |
+| 人工评测 | `archive/legacy_manual_eval/`（原 `02_validation_test.ipynb`、`validation_outputs.json`、`validation_report.md`） | 5 条用例，原始输出已存档（旧版，已归档） |
 | 理论输入 | `检索增强生成的自动评估.pdf` | RAGAS（EACL 2024 Demo）已读 |
 
 ### 尚缺（按严重度排序）
@@ -75,7 +75,7 @@
 - 输入「广州 28℃ 女 学生党 通勤」→ 召回南方湿热 + 女 + 平价档，且不召回北方干冷（BM25 路径已实测通过）
 - 同一 query 连续 3 次，top-3 doc_id 稳定（已实测通过）
 - 检索耗时 < 300ms（本地；BM25 实测 ~0ms，含向量需本地复测）
-- ⚠️ **待本地完成**：`notebooks/03_rag_build_and_check.ipynb` 需在装好 `bge-small-zh-v1.5` 的环境跑一遍，确认 dense / hybrid 两路真实数字
+- [x] **本地复测通过**（2026-12-21，`data/rag_sanity_check.json`：`dense_available=true`，三路 top-3 稳定，平均耗时 29.6 ms）
 
 ---
 
@@ -85,6 +85,7 @@
 
 - [ ] **用例集扩容**：40–60 条，按 5 气候 × 6 场景 × 3 预算 × 2 性别抽样
   - 每条标注：gold 证据 `doc_id`、应含要素、**禁止要素**（超预算品牌 / 与温度矛盾的单品 / 不存在的品牌）
+  - 生成器已就绪：`eval/gen_cases.py` → `eval/eval_cases.json`（152 条：triple 90 / pair 20 / scene 12 / detail 30；easy 36 · medium 86 · hard 30），配套 `notebooks/04_eval_cases_build.ipynb`（待本地跑一遍复核）
 - [ ] **检索层指标**：Recall@K、MRR、Precision@K（有 gold doc_id 即可计算）
 - [ ] **生成层指标**（借鉴 RAGAS，不依赖人工标注真值）
   - Faithfulness：答案能否被检索内容支撑

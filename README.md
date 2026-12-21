@@ -13,8 +13,8 @@
 * **🌦️ 实时天气感知**：接入和风天气 API，精准提取目标城市的气温、湿度、紫外线及降水概率，动态应对日夜温差。
 * **🎨 韩系 Clean Fit 风格约束**：通过强 Prompt 约束与风格检索，拒绝千篇一律的推荐。主打低饱和度（莫兰迪色系）与修身版型（微阔、落肩），提升大众单品的穿搭质感。
 * **💰 多档预算与国货品牌对标**：拒绝“虚假高档”。引入品牌梯队 RAG（如学生党-鹿岛/以纯，上班族-优衣库/TOPTEN10），提供单品真实价格与套装折扣计算，实现精准导购。
-* **🧠 结构化 RAG 检索架构**：自建材质库（`material_guide.json`）与风格库（`style_guide.json`），Agent 根据天气和用户需求，自动调用并过滤匹配的材质与品牌。
-* **⚖️ 基于规则的二元校验**：借鉴 CheckEval 思想，用二元 checklist 从温度合理性、分层完整性、材质具体性、场景贴合、特殊提醒、配色建议六个维度评审输出质量，详见 `docs/validation_report.md`（当前为人工评审，自动化打分脚本计划在路线图 P2 阶段补齐）。
+* **🧠 结构化 RAG 检索架构**：自建结构化知识库 `data/knowledge_base.json`（36 条，含 `doc_id` 与 metadata）与风格库 `style_guide.json`，Agent 根据天气和用户需求，自动调用并过滤匹配的材质与品牌。
+* **⚖️ 基于规则的二元校验**：借鉴 CheckEval 思想，用二元 checklist 从温度合理性、分层完整性、材质具体性、场景贴合、特殊提醒、配色建议六个维度评审输出质量（早期人工评审已归档到 `archive/legacy_manual_eval/validation_report.md`；自动化评估在路线图 P2 阶段完成）。
 
 ## 🛠️ 技术栈 (Tech Stack)
 
@@ -69,4 +69,4 @@ python app/gradio_app.py
 - **检索层已实现（P1）**：`src/rag/` 提供混合检索 —— 元数据硬过滤 + BM25 + 向量召回 + RRF 融合，入口是 `tools.search_outfit_knowledge`。
 - 知识库 `data/knowledge_base.json` 共 36 条（30 条材质方案 + 6 条场景建议），每条带 `doc_id` 与结构化 metadata；输出可追溯到具体条目。
 - 向量模型 `BAAI/bge-small-zh-v1.5` 不可用时会自动降级为 BM25-only，不影响跑通。
-- 评估仍为人工评审（见 `docs/validation_report.md`），自动化评分与多组基线对比在路线图 P2 阶段完成。
+- 评估：早期人工评审（5 条用例）已归档到 `archive/legacy_manual_eval/`；P2 的用例生成器已就绪（`eval/gen_cases.py` → `eval/eval_cases.json`，152 条，自动生成、零人工标注），检索指标与四组基线对比待补。
