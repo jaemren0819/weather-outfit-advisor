@@ -17,3 +17,7 @@ EMBEDDING_MODEL = "BAAI/bge-small-zh-v1.5"
 
 # 缓存
 WEATHER_CACHE_TTL = 1800
+
+# RAG 检索
+RAG_TOP_K = 5      # 默认召回条数
+RAG_RRF_K = 60     # RRF 融合的平滑常数，取常见默认值 60

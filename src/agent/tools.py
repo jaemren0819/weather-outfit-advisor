@@ -3,9 +3,10 @@ from pathlib import Path
 
 from langchain.tools import tool
 
+from ..config import RAG_TOP_K
 from ..weather.client import WeatherClient
 
-# 以文件位置定位数据目录，避免依赖进程当前工作目录（原来用相对路径 "data/..."，换个入口就会失败）
+# 以文件位置定位数据目录，避免依赖进程当前工作目录
 DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 
 weather_client = WeatherClient()
@@ -16,22 +17,6 @@ def _load_json(filename: str):
         return json.load(f)
 
 
-def _parse_range(text: str):
-    """把 '20-30' / '20~30' 解析为 (20.0, 30.0)，解析失败返回 None。"""
-    if not text:
-        return None
-    try:
-        low, high = str(text).replace("~", "-").replace("—", "-").split("-", 1)
-        return float(low), float(high)
-    except (ValueError, AttributeError):
-        return None
-
-
-def _overlaps(a, b) -> bool:
-    """两个温度区间是否相交；任一为 None 视为不匹配。"""
-    return bool(a) and bool(b) and a[0] <= b[1] and b[0] <= a[1]
-
-
 @tool
 def query_weather(city: str, date: str = "today") -> str:
     """查询指定城市和日期的天气。date 支持 today 或 tomorrow"""
@@ -40,36 +25,34 @@ def query_weather(city: str, date: str = "today") -> str:
 
 
 @tool
-def query_material_guide(climate_type: str, temp_range: str) -> str:
-    """
-    根据气候类型和温度区间查询材质与价格指南。
-    参数 climate_type: 例如 '南方湿热', '北方干冷', '昼夜温差大'
-    参数 temp_range: 例如 '20-30', '0-10'
+def search_outfit_knowledge(query: str, climate: str = "", gender: str = "", budget: str = "") -> str:
+    """从穿搭知识库中检索最相关的条目（材质方案 / 场景建议），返回带 doc_id 的内容。
+
+    参数：
+      query: 自然语言检索描述，例如 "广州 30℃ 湿度高 通勤 透气"
+      climate: 气候类型，可选 '南方湿热' / '南方湿冷' / '北方干冷' / '北方干燥' / '热带'，不确定就留空
+      gender: '男' 或 '女'，不确定就留空
+      budget: '学生党/极致性价比' 或 '上班族/大众品质' 或 '轻户外/功能性'，不确定就留空
     """
     try:
-        guides = _load_json("material_guide.json")
+        from ..rag import get_retriever
+
+        retriever = get_retriever()
+        hits = retriever.retrieve(
+            query,
+            filters={"climate": climate, "gender": gender, "budget_tier": budget},
+            top_k=RAG_TOP_K,
+        )
     except Exception as e:
-        return f"读取材质库失败: {e}"
+        return f"知识库检索失败: {type(e).__name__}: {e}"
 
-    wanted = _parse_range(temp_range)
+    if not hits:
+        return "知识库中没有匹配到条目，请根据常识给出符合大众品牌定位的建议。"
 
-    # 优先：气候匹配 且 温度区间相交
-    matched = [
-        g for g in guides
-        if climate_type in g.get("climate", "")
-        and _overlaps(_parse_range(g.get("temp_range", "")), wanted)
-    ]
-    # 退一步：只要求气候匹配
-    if not matched:
-        matched = [g for g in guides if climate_type in g.get("climate", "")]
-    # 再退一步：只要求温度区间相交
-    if not matched:
-        matched = [g for g in guides if _overlaps(_parse_range(g.get("temp_range", "")), wanted)]
-
-    if not matched:
-        return "未找到精确匹配的材质指南，请根据常识给出符合大众品牌定位的建议。"
-
-    return json.dumps(matched, ensure_ascii=False, indent=2)
+    lines = []
+    for h in hits:
+        lines.append(f"[{h.doc.doc_id}] {h.doc.title}\n{h.doc.content}")
+    return "\n\n".join(lines)
 
 
 @tool

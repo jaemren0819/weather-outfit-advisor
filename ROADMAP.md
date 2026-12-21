@@ -57,25 +57,25 @@
 
 目标：把「子串匹配」换成「结构化过滤 + 语义召回」的混合检索。
 
-- [ ] **知识库重构**：由扁平 JSON 转为「条目级文档」，每条含 `doc_id` + `metadata`
-  - metadata 字段：`climate`、`temp_min`、`temp_max`、`gender`、`budget_tier`、`layer`、`brand`、`price_low`、`price_high`
-- [ ] **语料扩充**（纯数据活，决定系统可用性）
-  - 5 气候带（南方湿热 / 南方湿冷 / 北方干冷 / 北方干燥 / 热带）× 2 性别 × 3 预算档 ≈ 30 条
-  - 风格规则 8–10 条、场景修饰（通勤 / 约会 / 运动 / 旅游 / 海边 / 日常）6 条
-  - 合计约 50 个 doc
-- [ ] **切分策略**：条目本就短，不做暴力切分；把结构化字段拼成一段自然语言作为 embedding 输入，原 JSON 作 payload 保留
-- [ ] **Embedding + 向量库**：`BAAI/bge-small-zh-v1.5`（config 已写）+ FAISS（本地轻量，简历上比 Chroma 好解释）
-- [ ] **检索接口**：统一 `Retriever.retrieve(query, filters, top_k)`
-  - query 构造：城市 + 温度 + 场景 + 性别 + 预算 拼接
-  - 先按 metadata 硬过滤（气候带 / 性别 / 预算档），再语义召回 top-k
-- [ ] **混合检索**：BM25（jieba 分词）+ 向量，RRF 融合；可选 `bge-reranker-base` 重排
-- [ ] **接入 Agent**：用 retriever 替换 `tools.py` 中的子串匹配，保留 `@tool` 形态
-- [ ] **依据注入**：top-k 结果以带 `doc_id` 的结构块写入 prompt，要求模型输出时引用
+- [x] **知识库重构**：`data/knowledge_base.json`，每条含 `doc_id` + `metadata`
+  - metadata 字段：`climate`、`temp_range`、`gender`、`budget_tier`、`brands`（场景类另有 `scene`）
+- [x] **语料扩充**：30 条材质方案（5 气候 × 2 性别 × 3 预算档）+ 6 条场景建议 = 36 doc
+  - 风格约束仍留在 `data/style_guide.json`（全局唯一一份，由 `query_style_guide` 直读，避免与 KB 重复）
+- [x] **切分策略**：单条只有几十到一百多字，**不切分**；结构化字段拼进 `embed_text` 参与检索
+- [x] **Embedding + 向量索引**：`BAAI/bge-small-zh-v1.5` + numpy 精确余弦（`DenseIndex`）
+  - 未用 FAISS：36 条语料暴力内积 <1ms，IVF/HNSW 参数调不好反而掉召回；接口保留，万级以上换 `faiss.IndexFlatIP` 只改一个类
+- [x] **检索接口**：`HybridRetriever.retrieve(query, filters, top_k, mode)`，`mode ∈ {hybrid, dense, bm25}`（单路留给 P2 消融）
+  - 过滤规则：过滤键只对「元数据里带该字段」的文档生效 → 场景类文档不受 climate/gender 约束，仍可被召回
+- [x] **混合检索**：BM25（手写 Okapi，jieba 可选，无 jieba 自动退回字符二元组）+ 向量，RRF 融合（k=60）
+- [ ] **Rerank**（可选）：`bge-reranker-base` 对 top-k 重排 —— 留作 P2 的 D 组实验变量
+- [x] **接入 Agent**：`tools.search_outfit_knowledge` 替换旧的关键词匹配；旧实现归档到 `archive/keyword_baseline.py`（基线 B）
+- [x] **依据注入**：检索结果带 `[doc_id]` 写入 prompt，system prompt 要求标注来源、不得编造知识库外品牌价格
 
 **验收**
-- 输入「广州 28℃ 女 学生党 通勤」→ 召回南方湿热 + 女 + 平价档，且不召回北方干冷
-- 同一 query 连续 3 次，top-3 doc_id 稳定
-- 检索耗时 < 300ms（本地）
+- 输入「广州 28℃ 女 学生党 通勤」→ 召回南方湿热 + 女 + 平价档，且不召回北方干冷（BM25 路径已实测通过）
+- 同一 query 连续 3 次，top-3 doc_id 稳定（已实测通过）
+- 检索耗时 < 300ms（本地；BM25 实测 ~0ms，含向量需本地复测）
+- ⚠️ **待本地完成**：`notebooks/03_rag_build_and_check.ipynb` 需在装好 `bge-small-zh-v1.5` 的环境跑一遍，确认 dense / hybrid 两路真实数字
 
 ---
 

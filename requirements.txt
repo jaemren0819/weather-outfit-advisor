@@ -8,3 +8,7 @@ gradio==6.30.0
 requests==2.34.2
 python-dotenv==1.2.4
 pydantic==2.14.0
+# RAG 检索用的向量模型（会带入 torch）
+sentence-transformers==6.1.0
+# 可选：装了会用 jieba 分词，不装自动退回字符二元组
+# jieba

@@ -66,6 +66,7 @@ python app/gradio_app.py
 
 ## 📌 当前状态
 
-- `src/rag/` 目前为空目录：**检索环节尚未实现**。当前版本通过 `@tool` 工具调用 + 关键词匹配把知识库内容注入提示词，属于工具增强的 Agent 原型，还不是严格意义上的 RAG。
-- 知识库 `data/material_guide.json` 目前仅收录「南方湿热」1 条记录，其余气候带的补充在路线图 P1 阶段完成。
-- 评估为人工评审（见 `docs/validation_report.md`），尚未接入自动化评分脚本。
+- **检索层已实现（P1）**：`src/rag/` 提供混合检索 —— 元数据硬过滤 + BM25 + 向量召回 + RRF 融合，入口是 `tools.search_outfit_knowledge`。
+- 知识库 `data/knowledge_base.json` 共 36 条（30 条材质方案 + 6 条场景建议），每条带 `doc_id` 与结构化 metadata；输出可追溯到具体条目。
+- 向量模型 `BAAI/bge-small-zh-v1.5` 不可用时会自动降级为 BM25-only，不影响跑通。
+- 评估仍为人工评审（见 `docs/validation_report.md`），自动化评分与多组基线对比在路线图 P2 阶段完成。
